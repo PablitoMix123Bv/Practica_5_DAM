@@ -1,0 +1,56 @@
+1. React Native es una libreria que facilita el diseño de aplicaciones
+móviles/nativas es útil ya que permite reutilizar código llamado compo-
+-nentes, es eficiente al momento de actualizar el contenido ya que inte-
+-gra los estados que permite renderizar información, contenido en un pu-
+-nto en especifico dentro del componente o código.
+
+2. Una aplicación en si sería un software nativo que fue desarrollado para
+un sistema operativo, en la actualidad utilizo aplicaciones como Facebook,
+instagram, spotify, youtube, etc.
+
+3. Las aplicaciones nativas son aquellas que fueron diseñadas para un SO
+especifico
+Aplicaciones hibridas: Aquellas aplicaciones que han sido desarrolladas
+en HTML, CSS y JavaScript para posteriormente ser empaquetadas en contene-
+-dores.
+Aplciaciones web progresivas: Aquellas páginas accesibles desde una URL
+
+
+4. Componentes básicos de React Native
+
+View: Funciona como contenedor o div de html, es útil cuando queremos hacer
+contenedores ya que podemos darle el aspecto visual que queramos tales compo
+color, tamaño, alineación, distribución, etc.
+Text: Sirve para insertar líneas de texto dentro de nuestra aplicación.
+Image: Permite importar o mostrar una imagen ya sea desde nuestro archivos
+locales como carpetas o desde un enlace externo.
+TextInput: Permite la entrada de texto por parte del usuario.
+
+5. 
+
+¿Qués es useState?
+Es una de las características de React, se imoporta en las primeras líenas 
+para poder utilzarla.
+
+¿Para que sirve?
+Es fundamental al momento de querer actualizar o renderizar en tiempo real
+dentro de nuestra Aplciaciones.
+
+Escribe un ejemplo sencillo donde se utilice 
+
+Cuando el usuario le da like o dislike a un video se esperaria que el número
+aumente o descienda. Esto es posible gracias al useState
+
+6. 
+
+a) Básicamente es importante debido a que sin el estado sería más dificil
+renderizar el contenido en vivo, probablemente en otras tipos de aplicaciones
+replicar esas tareas usando JavaScript Vanilla sea posible sin embargo react Native
+destaca por tener el estado.
+
+b) Sería tal vez imposible renderizar en tiempo real las infomración dentro de nuestro
+proyecto o aplicación nativa
+
+c) Cuando queremos que cierto componente cambie de color para resaltar que ha sido
+presionado podemos usar el estado para que cambie de color.
+
